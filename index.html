@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adidas Clone Header</title>
+
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- Adidas Font -->
+  <link href="https://db.onlinewebfonts.com/c/c0cd6ec8ce6d2bbd315a13b62ed13550?family=AdihausDIN" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Top Black Promo Strip -->
+<div class="promo-bar">
+  <p class="promo-text">STUDENT GET 15% OFF <i class="fa-solid fa-chevron-down"></i></p>
+  <p class="promo-text">SIGN UP & GET 10% OFF <i class="fa-solid fa-chevron-down"></i></p>
+  <p class="promo-text">DELIVERY , RETURN & EXCHANGE <i class="fa-solid fa-chevron-down"></i></p>
+</div>
+
+
+
+  <!-- Header Wrapper -->
+  <header>
+    <!-- Small Nav (Top Right) -->
+    <div class="top-nav">
+      <a href="#">help</a>
+      <a href="#">orders and returns</a>
+      <a href="#">sign up</a>
+      <a href="#">log in</a>
+    </div>
+
+    <!-- Main Navbar -->
+    <div class="main-navbar">
+      
+      <!-- Left side (Hamburger + Wishlist on mobile) -->
+      <div class="nav-left">
+        <div class="hamburger" id="hamburger">
+          <i class="fas fa-bars"></i>
+        </div>
+        <div class="icon wishlist-left">
+          <i class="fa-regular fa-heart"></i>
+        </div>
+      </div>
+
+      <!-- Center Logo -->
+      <div class="logo">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas Logo" width="50">
+      </div>
+
+      <!-- Center Nav Links (desktop only) -->
+      <ul class="nav-links">
+        <li>SHOES</li>
+        <li>MEN</li>
+        <li>WOMEN</li>
+        <li>KIDS</li>
+        <li><b>SPORTS & LIFESTYLE</b></li>
+        <li>OUTLET</li>
+      </ul>
+
+      <!-- Right Side (Search + User + Wishlist + Cart) -->
+      <div class="nav-right">
+        <div class="search-box">
+          <input type="text" placeholder="Search">
+          <i class="fa-solid fa-magnifying-glass" id="searchOpen"></i>
+        </div>
+
+        <div class="icon">
+          <i class="fa-regular fa-user"></i>
+        </div>
+
+        <div class="icon wishlist-right">
+          <i class="fa-regular fa-heart"></i>
+        </div>
+
+        <div class="icon cart">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="badge">1</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Side Drawer Menu -->
+  <div class="side-menu" id="sideMenu">
+    <!-- Top Logo -->
+    <div class="side-logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas Logo">
+    </div>
+
+    <!-- Close Btn -->
+    <div class="close-btn" id="closeBtn"><i class="fas fa-times"></i></div>
+
+    <!-- Main Nav -->
+    <ul class="side-nav">
+      <li>SHOES <i class="fa-solid fa-chevron-right"></i></li>
+      <li>MEN <i class="fa-solid fa-chevron-right"></i></li>
+      <li>WOMEN <i class="fa-solid fa-chevron-right"></i></li>
+      <li>KIDS <i class="fa-solid fa-chevron-right"></i></li>
+      <li>SPORTS & LIFESTYLE <i class="fa-solid fa-chevron-right"></i></li>
+      <li>OUTLET <i class="fa-solid fa-chevron-right"></i></li>
+      <li>MATCHING SETS </li>
+    </ul>
+
+    <hr>
+
+    <!-- Secondary Nav -->
+    <ul class="side-nav secondary">
+      <li>Order Tracker </li>
+      <li>My Profile</li>
+      <li>Store Finder </li>
+      <li>Help & Customer Service</li>
+      <li>Returns </li>
+      <li>Signup </li>
+    </ul>
+
+    <!-- Bottom Country Selector -->
+    <div class="country">
+      <img src="https://flagcdn.com/w20/in.png" alt="India Flag">
+      <span>India</span>
+    </div>
+  </div>
+
+  <!-- Sign In Modal -->
+<div class="modal" id="loginModal">
+  <div class="modal-content">
+    <span class="close-modal" id="closeLogin">&times;</span>
+
+    <!-- Logo + Title -->
+    <div class="modal-logo">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Adidas_Logo.svg" alt="Adidas Logo">
+      <h2>LOG IN OR SIGN UP</h2>
+      <p>Enjoy members-only access to exclusive products, experiences, offers and more.</p>
+    </div>
+
+    <!-- Social Logins -->
+    <div class="social-login">
+      <button><i class="fab fa-google"></i></button>
+      <button><i class="fab fa-facebook"></i></button>
+      <button><i class="fab fa-apple"></i></button>
+    </div>
+
+    <!-- Email Input -->
+    <div class="email-box">
+      <input type="email" placeholder="EMAIL ADDRESS *">
+    </div>
+
+    <!-- Checkboxes -->
+    <div class="checkboxes">
+      <label><input type="checkbox"> I would like to stay up to date with adidas. <b>READ MORE</b></label>
+      <label><input type="checkbox"> I have read and accepted the <b>Terms & Conditions</b> and <b>Privacy Policy</b>. *</label>
+      <label><input type="checkbox"> Yes, I want to receive the latest adidas offers and product news. <b>READ MORE</b></label>
+      <label><input type="checkbox" checked> Keep me logged in. Applies to all options. <b>More info</b></label>
+    </div>
+
+    <!-- Continue Btn -->
+    <button class="continue-btn">CONTINUE <i class="fa-solid fa-arrow-right"></i></button>
+  </div>
+</div>
+
+
+  <!-- Search Drawer (Right Side) -->
+  <div class="search-drawer" id="searchDrawer">
+    <!-- Top Bar with Back Arrow -->
+    <div class="search-top">
+      <i class="fas fa-arrow-right back-btn" id="searchClose"></i>
+      <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+
+    <!-- Search Results -->
+    <ul class="search-results" id="searchResults">
+      <li data-name="shoes">Shoes</li>
+      <li data-name="men">Men T-Shirts</li>
+      <li data-name="women">Women Sneakers</li>
+      <li data-name="kids">Kids Jackets</li>
+      <li data-name="sports">Sports Accessories</li>
+      <li data-name="outlet">Outlet Sale</li>
+    </ul>
+  </div>
+
+  <!-- JS -->
+  <script src="index.js"></script>
+</body>
+</html>
